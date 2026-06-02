@@ -1,0 +1,4 @@
+.terraform
+out/*/**/*
+!out/*/.keep
+node_modules
